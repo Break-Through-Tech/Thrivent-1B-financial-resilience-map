@@ -4,7 +4,11 @@ import joblib
 
 
 # Load trained model
-model = joblib.load("outputs/final_model.joblib")
+@st.cache_resource
+def load_model():
+    return joblib.load("outputs/final_model.joblib")
+
+model = load_model()
 
 
 # Page title and description
@@ -172,9 +176,22 @@ if st.button("Predict"):
             "A6": [credit_confidence]
         })
 
-        probability = model.predict_proba(input_data)[0][1]
+        try:
+            probability = model.predict_proba(input_data)[0][1]
+            prediction = model.predict(input_data)[0]
 
-        st.success(
-            f"Estimated probability of financial fragility: "
-            f"{probability:.1%}"
-        )
+            st.success(
+                f"Estimated probability of financial fragility: "
+                f"{probability:.1%}"
+            )
+
+            if prediction == 1:
+                st.write("Model classification: Financially fragile")
+            else:
+                st.write("Model classification: Financially resilient")
+        
+        except Exception as e:
+            st.error(
+                "Prediction could not be generated. "
+                "Please check the input values and model configuration."
+            )
