@@ -6,7 +6,7 @@ import joblib
 # Load trained model
 @st.cache_resource
 def load_model():
-    return joblib.load("outputs/final_model.joblib")
+    return joblib.load("production/final_model.joblib")
 
 model = load_model()
 
