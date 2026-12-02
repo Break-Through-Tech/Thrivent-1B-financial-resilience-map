@@ -1,7 +1,4 @@
-# AI Studio Challenge Project Title
-
-> 💡 **Note for the team:** This is just a template. Update the above title with your AI Studio Challenge Project name. Remove all guidance notes and example text in this template and populate this README with your own content. You can work on this README throughout AI Studio, and get feedback from your AI Studio Coach and Challenge Advisor before finalizing it.  
-
+# Thriven Financial Resilience Map
 ---
 
 ### 👥 **Team Members**
@@ -10,11 +7,12 @@
 
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
-| Taylor Nguyen    | @taylornguyen | Data exploration, visualization, overall project coordination            |
-| Jordan Ramirez   | @jramirez     | Data collection, exploratory data analysis (EDA), dataset documentation  |
-| Amina Hassan     | @aminahassan  | Data preprocessing, feature engineering, data validation                 |
-| Shrinidh Tanthullu    | @shri0527      | Model Interpretation  |
-|Phuntsok gyaltsen | @ | Model evaluation, performance analysis, results interpretation           |
+| Agnes Nguyen | @agnes-ngu | Data preprocessing & exploration, feature engineering, application deployment, overall project coordination |
+| Alexis DaCosta  | @alexie-louise | Model creation, exploratory data analysis (EDA), dataset documentation  |
+| Siya   | @siyadeshmukh4  | Model creation, feature engineering, data validation                 |
+| Shrinidh Tanthullu | @shri0527 | Model Interpretation, visualization  |
+| Phuntsok Gyaltsen | @phuntsok-lab | Model creation, model evaluation, performance analysis, results interpretation |
+| Ifunanya Okafor | @nanYalfu | Data documentation, data validation, model creation, overall project coordination |
 
 ---
 
@@ -22,9 +20,9 @@
 
 **Example:**
 
-- Developed a machine learning model using `[model type/technique]` to address `[challenge project task]`.
-- Achieved `[key metric or result]`, demonstrating `[value or impact]` for `[host company]`.
-- Generated actionable insights to inform business decisions at `[host company or stakeholders]`.
+- Developed a machine learning model using `logistic regression, tree based, gradient boosting` to address `household financial stability predictions`.
+- Achieved `[key metric or result]`, demonstrating `[value or impact]` for `Thrivent`.
+- Generated actionable insights to inform business decisions at `Thrivent`.
 - Implemented `[specific methodology]` to address industry constraints or expectations.
 
 ---
@@ -120,4 +118,5 @@ Cite relevant papers, articles, or resources that supported your project.
 
 ## 🙏 **Acknowledgements** (Optional but encouraged)
 
+Many thanks to Julio Contreras and Nathan Rickert for all their guidance and support throughout the process. Thank you to the BreakThrough Tech Community for the opportunity to work on this challenge from start to end.
 Thank your Challenge Advisor, host company representatives, TA, and others who supported your project.
