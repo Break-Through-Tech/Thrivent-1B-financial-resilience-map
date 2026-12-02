@@ -247,4 +247,4 @@ License to be confirmed with our Challenge Advisor. The SHED data is public-use 
 
 ## 🙏 **Acknowledgements**
 
-Thank you to our Challenge Advisor, **Nathan Rickert** (Thrivent), and our AI Studio Coach, **Julio Contreras** (Break Through Tech), for their guidance throughout the project, and to the Break Through Tech AI Studio program for making this collaboration possible.
+Many thanks to Julio Contreras and Nathan Rickert for all their guidance and support throughout the process. Thank you to the BreakThrough Tech Community for the opportunity to work on this challenge from start to end.
