@@ -14,7 +14,7 @@ A Break Through Tech AI Studio project (Fall 2026) built with Thrivent. We use t
 |------------------|---------------|--------------------------------------------------------------------------|
 | Agnes Nguyen    | @agnes-ngu | Data preprocessing & exploration, feature engineering, application deployment, overall project coordination          |
 | Alexis DaCosta   | @alexie-louise   | Model creation, exploratory data analysis (EDA), dataset documentation |
-| Siya    | @siyadeshmukh4  | Model creation, feature engineering, data validation   |
+| Siya    | @siyadeshmukh4  | Model creation, feature engineering, data validation, model comparison   |
 | Shrinidh Tanthullu    | @shri0527      | Data Validation, Model Creation, Model Comparsion  |
 |Phuntsok gyaltsen | @ phuntsok-lab| Model creation, model evaluation, performance analysis, results interpretation  |
 |Ifunanya Okafor  |@nanYalfu  |Data documentation, data validation, model creation, overall project coordination|
